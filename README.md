@@ -1,24 +1,13 @@
 # legal-devoku
 
-Public legal pages for the main **Devoku** app (not Parquet).
+Draft / working copy. **Canonical live URLs are on the company domain:**
 
-Live after GitHub Pages is enabled:
-- Home: https://codedlinas.github.io/legal-devoku/
-- Privacy: https://codedlinas.github.io/legal-devoku/privacy/
-- Support: https://codedlinas.github.io/legal-devoku/support/
-- Delete account: https://codedlinas.github.io/legal-devoku/delete-account/
+- https://legal.devoku.com/
+- Privacy: https://legal.devoku.com/privacy/
+- Support: https://legal.devoku.com/support/
+- Delete account: https://legal.devoku.com/delete-account/
 
-Style matches the existing Parquet pages on [legal.devoku.com](https://legal.devoku.com).
+Hosted from repo `codedlinas/devoku-legal` (same site as Devoku Parquet, separate section).
+Parquet remains under https://legal.devoku.com/parquet/.
 
-## Enable GitHub Pages
-1. Repo **Settings → Pages**
-2. Source: **Deploy from a branch**
-3. Branch: `main` / folder `/` (root)
-4. Save, wait ~1 minute
-
-## Note
-You already host Parquet legal docs at `legal.devoku.com` (`codedlinas/devoku-legal`).
-This repo is separate on purpose. If you later want one domain, copy the `privacy/`,
-`terms/`, etc. folders into `devoku-legal` under something like `/app/` and keep the CNAME.
-
-Company details default to **Coded, UAB** (same as Parquet). Have counsel review before treating as final.
+Do not use `codedlinas.github.io` links in App Store / Play listings.
